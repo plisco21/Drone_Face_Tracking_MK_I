@@ -1,0 +1,6 @@
+PyQt6>=6.5
+matplotlib>=3.7
+numpy
+opencv-python
+scipy
+Pillow
